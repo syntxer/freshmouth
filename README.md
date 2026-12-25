@@ -17,3 +17,14 @@
 - **In-Game Config & Showcase Commands:** Includes a client configuration screen (per-mob toggles, sensitivity, smoothing) and `/freshmouth` commands for spawning showcase dummies/mobs and controlling preview animations.
 
 ---
+
+## Issues & Feedback
+
+Found a bug, visual glitch, or compatibility issue? Have a suggestion for a new mob or feature?
+
+Please open an **[Issue](../../issues)** in this repository! To help resolve bugs faster, please include:
+- **Minecraft & Mod Versions** (e.g., `NeoForge 1.21.1`, `Fresh Mouth 1.0.1`, `EMF`, `ETF`).
+- **Active Resource Packs** (e.g., *Fresh Animations*, *Just Expressions*, *Fresh Moves*, or vanilla).
+- **Steps to Reproduce** and **screenshots / videos / logs** (`latest.log`), if applicable.
+
+---
