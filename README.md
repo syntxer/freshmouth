@@ -9,7 +9,7 @@
 - **Real-Time Voice Chat Sync:** Animates player mouths based on live microphone volume in **Simple Voice Chat** and **Plasmo Voice** with zero manual calibration.
 - **Dynamic Player & Mob Reactions:**
   - **Players:** Reacts to voice chat, eating, drinking, taking damage, chat messages, and custom keybinds.
-  - **37 Supported Mobs:** Mobs open and close their mouths during ambient, hurt, death, and attack sounds.
+  - **Supported Mobs:** Mobs open and close their mouths during ambient, hurt, death, and attack sounds.
 - **Seamless Compatibility (With or Without Fresh Packs):**
   - Automatically merges with **Fresh Moves** and **Just Expressions** for full eye + mouth facial expressions on players.
   - Dynamically integrates with **Fresh Animations** for mobs, and cleanly falls back to vanilla-compatible 3D mouths when those resource packs are disabled.
