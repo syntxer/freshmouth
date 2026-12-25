@@ -1,6 +1,6 @@
 # Fresh Mouth
 
-**Fresh Mouth** is a client-side Minecraft mod for **NeoForge 1.21.1** that adds expressive, real-time **3D animated mouths** to **players** and **37 mobs**. Built in the style of **Fresh Moves**, **Just Expressions**, and **Fresh Animations**, it reacts dynamically to voice chat, player actions, and mob sounds—while also working cleanly in a pure vanilla setup without requiring those resource packs.
+**Fresh Mouth** is a client-side Minecraft mod for **NeoForge 1.21.1** that adds expressive, real-time **3D animated mouths** to **players** and **mobs**. Built in the style of **Fresh Moves**, **Just Expressions**, and **Fresh Animations**, it reacts dynamically to voice chat, player actions, and mob sounds—while also working cleanly in a pure vanilla setup without requiring those resource packs.
 
 ---
 
